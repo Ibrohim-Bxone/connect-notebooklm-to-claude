@@ -1,0 +1,20 @@
+# Personal / generated media (do not publish)
+*.mp3
+*.mp4
+*.wav
+*.m4a
+
+# Personal local notes / cheat sheet (contains private notebook IDs & paths)
+NOTEBOOKLM.md
+
+# Auth / secrets
+.notebooklm/
+**/storage_state.json
+**/browser_profile/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
